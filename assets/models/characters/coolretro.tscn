@@ -1,0 +1,5 @@
+[gd_scene load_steps=2 format=3 uid="uid://bvnvoexfbvgh4"]
+
+[ext_resource type="PackedScene" uid="uid://cau617ytuhq3y" path="res://scenes/entities/coolretro.glb" id="1_20i6k"]
+
+[node name="coolretro" instance=ExtResource("1_20i6k")]

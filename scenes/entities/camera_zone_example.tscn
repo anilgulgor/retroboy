@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://bjndhh6y0kbrm"]
+
+[ext_resource type="Script" uid="uid://87d7ugt3jb0l" path="res://scripts/camera/camera_zone.gd" id="1_zone"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1"]
+size = Vector3(10, 10, 10)
+
+[node name="CameraZone_Profile" type="Area3D"]
+script = ExtResource("1_zone")
+spring_arm_length = 10.0
+camera_pitch = 0.0
+camera_fov = 75.0
+camera_offset = Vector3(0, 0.8, 0)
+spring_arm_yaw = -1.5708
+transition_speed = 3.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_1")
